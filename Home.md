@@ -1,4 +1,4 @@
-**HealthyBee.fit*  
+**HealthyBee.fit**
 
 ## Resources
 
